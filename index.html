@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LegaLion — Coming soon</title>
+<meta name="description" content="LegaLion, the global legal platform: legislation and case law from Morocco, France, Canada, the UAE, North Africa and OHADA. Coming soon.">
+<link rel="canonical" href="https://legalion.law/">
+<link rel="alternate" hreflang="en" href="https://legalion.law/?lang=en">
+<link rel="alternate" hreflang="fr" href="https://legalion.law/?lang=fr">
+<link rel="alternate" hreflang="ar" href="https://legalion.law/?lang=ar">
+<link rel="alternate" hreflang="es" href="https://legalion.law/?lang=es">
+<link rel="alternate" hreflang="x-default" href="https://legalion.law/">
+<meta name="theme-color" content="#0B3D2E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LegaLion">
+<meta property="og:title" content="LegaLion — Coming soon">
+<meta property="og:description" content="The King of Law is coming.">
+<meta property="og:url" content="https://legalion.law/">
+<meta property="og:image" content="https://legalion.law/lion.jpg">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LegaLion — Coming soon">
+<meta name="twitter:description" content="The King of Law is coming.">
+<meta name="twitter:image" content="https://legalion.law/lion.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B3D2E'/%3E%3Crect x='5' y='5' width='54' height='54' rx='10' fill='none' stroke='%23C9A55C' stroke-width='1.5'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23C9A55C'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="lion.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--vert:#0B3D2E;--vert-2:#06231B;--or:#C9A55C;--or-clair:#E3C88E;--ivoire:#F5F1E8}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:#0A2A2B;color:var(--ivoire);font-family:Inter,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:300;-webkit-font-smoothing:antialiased;min-height:100svh;display:flex;flex-direction:column;overflow-x:hidden}
+a{color:inherit}
+/* La photo du lion, en filigrane plein écran */
+.fond{position:fixed;inset:0;z-index:-2;background:#0A2A2B url(lion.jpg) 78% center/cover no-repeat;animation:apparition 2.4s ease-out both}
+.fond::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,30,26,.82) 0%,rgba(6,30,26,.55) 45%,rgba(6,30,26,.15) 100%)}
+@keyframes apparition{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
+.langues{position:fixed;top:max(16px,env(safe-area-inset-top));right:16px;display:flex;gap:2px;z-index:2}
+.langues button{font:inherit;font-size:.72rem;letter-spacing:.14em;background:none;border:0;color:rgba(245,241,232,.6);padding:.5rem .55rem;cursor:pointer;border-radius:3px}
+.langues button:hover,.langues button:focus-visible{color:var(--or-clair)}
+.langues button:focus-visible{outline:1px solid var(--or);outline-offset:2px}
+.langues button[aria-pressed="true"]{color:var(--or)}
+main{flex:1;display:flex;align-items:center;padding:96px 16px 32px}
+.bloc{width:100%;max-width:620px;margin-inline:auto;text-align:center;animation:monte 1.6s .3s ease-out both}
+@keyframes monte{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.marque{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(2rem,6.5vw,3rem);letter-spacing:.06em;color:var(--ivoire);margin:0}
+.marque span{color:var(--or)}
+.titre{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;color:var(--or);font-size:clamp(2.4rem,10.5vw,5.6rem);letter-spacing:.3em;margin:.2em 0 .25em;padding-inline-start:.3em;line-height:1.05}
+.filet{width:56px;height:1px;background:var(--or);opacity:.7;margin:0 auto 1.1rem}
+.accroche{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(1.2rem,3.8vw,1.6rem);color:rgba(245,241,232,.9);margin:0 auto;max-width:30ch}
+[lang="ar"] .titre{letter-spacing:0;padding-inline-start:0;font-family:"Noto Naskh Arabic","Cormorant Garamond",serif}
+[lang="ar"] .accroche{font-family:"Noto Naskh Arabic",serif;font-style:normal;line-height:1.9}
+footer{display:flex;justify-content:center;gap:1.4rem;flex-wrap:wrap;padding:16px 16px max(18px,env(safe-area-inset-bottom));font-size:.74rem;letter-spacing:.08em;color:rgba(245,241,232,.55)}
+footer a{text-decoration:none;border-bottom:1px solid rgba(201,165,92,.45)}
+footer a:hover,footer a:focus-visible{color:var(--or-clair)}
+/* Grand écran : le texte à gauche, le regard du lion à droite */
+@media (min-width:900px){
+  .bloc{margin-inline:6vw auto;max-width:560px}
+  footer{justify-content:flex-start;padding-inline:6vw}
+}
+/* Téléphone : le lion reste visible, le texte en bas sur un voile plus dense */
+@media (max-width:899px){
+  .fond{background-position:72% 30%}
+  .fond::after{background:linear-gradient(180deg,rgba(6,30,26,.25) 0%,rgba(6,30,26,.55) 45%,rgba(6,30,26,.9) 100%)}
+  main{align-items:flex-end;padding-bottom:24px}
+}
+@media (prefers-reduced-motion:reduce){.fond,.bloc{animation:none}}
+</style>
+</head>
+<body>
+<div class="fond" role="img" aria-label="Lion"></div>
+<nav class="langues" aria-label="Language">
+  <button type="button" data-lang="en" aria-pressed="true">EN</button>
+  <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+  <button type="button" data-lang="ar" aria-pressed="false" lang="ar">AR</button>
+  <button type="button" data-lang="es" aria-pressed="false">ES</button>
+</nav>
+<main>
+  <div class="bloc">
+    <p class="marque">Lega<span>L</span>ion</p>
+    <h1 class="titre" id="titre">COMING SOON</h1>
+    <div class="filet" aria-hidden="true"></div>
+    <p class="accroche" id="accroche">The King of Law is coming.</p>
+  </div>
+</main>
+<footer>
+  <span>© 2026 LegaLion</span>
+  <a href="mailto:al@laamrani-law.com" id="contact">Contact</a>
+</footer>
+<script>
+(function () {
+  var T = {
+    en: { t: 'COMING SOON', a: 'The King of Law is coming.', c: 'Contact', d: 'ltr', title: 'LegaLion — Coming soon' },
+    fr: { t: 'BIENTÔT', a: 'Le roi du droit arrive.', c: 'Contact', d: 'ltr', title: 'LegaLion — Bientôt' },
+    ar: { t: 'قريباً', a: 'ملك القانون قادم.', c: 'اتصل بنا', d: 'rtl', title: 'LegaLion — قريباً' },
+    es: { t: 'PRÓXIMAMENTE', a: 'El rey del derecho está por llegar.', c: 'Contacto', d: 'ltr', title: 'LegaLion — Próximamente' }
+  };
+  function appliquer(l) {
+    if (!T[l]) l = 'en';
+    var x = T[l], h = document.documentElement;
+    h.lang = l; document.querySelector('.bloc').dir = x.d; document.title = x.title;
+    document.getElementById('titre').textContent = x.t;
+    document.getElementById('accroche').textContent = x.a;
+    document.getElementById('contact').textContent = x.c;
+    document.querySelectorAll('.langues button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === l); });
+    try { localStorage.setItem('legalion-lang', l); } catch (e) {}
+  }
+  document.querySelectorAll('.langues button').forEach(function (b) {
+    b.addEventListener('click', function () { appliquer(b.dataset.lang); history.replaceState(null, '', '?lang=' + b.dataset.lang); });
+  });
+  var demande = new URLSearchParams(location.search).get('lang'), memo = null;
+  try { memo = localStorage.getItem('legalion-lang'); } catch (e) {}
+  appliquer(demande || memo || 'en');
+})();
+</script>
+</body>
+</html>
